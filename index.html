@@ -1,478 +1,198 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-theme="light">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Dhruv Sharma | Software Developer</title>
     <meta
       name="description"
-      content="Dhruv Sharma, Software Developer building production Generative AI systems: agentic voice AI, LLM evaluation pipelines, RAG, serverless AWS, React and TypeScript."
+      content="Dhruv Sharma, Software Developer building production AI systems with React, TypeScript, Python and AWS."
     />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='16' fill='%232f5d50'/><text x='50%' y='56%' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-style='italic' font-size='38' fill='%23f7f5f0'>d</text></svg>" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Instrument+Serif:ital@0;1&display=swap"
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
+    <script>
+      (function () {
+        var t = localStorage.getItem("theme");
+        if (t) document.documentElement.setAttribute("data-theme", t);
+      })();
+    </script>
   </head>
 
   <body>
     <header class="header">
       <div class="container header-inner">
         <a href="#top" class="logo">Dhruv Sharma</a>
-        <button
-          class="ham-icon"
-          aria-label="Toggle menu"
-          onclick="toggleMenu()"
-        >
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
         <nav>
           <ul class="nav-links">
-            <li><a href="#about" onclick="closeMenu()">About</a></li>
-            <li><a href="#experience" onclick="closeMenu()">Experience</a></li>
-            <li><a href="#skills" onclick="closeMenu()">Skills</a></li>
-            <li><a href="#projects" onclick="closeMenu()">Projects</a></li>
-            <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#contact">Contact</a></li>
           </ul>
         </nav>
+        <div class="header-actions">
+          <button class="icon-btn theme-toggle" aria-label="Toggle dark mode">
+            <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M1.5 12H4M20 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></svg>
+            <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></svg>
+          </button>
+          <button class="icon-btn ham-icon" aria-label="Toggle menu" aria-expanded="false">
+            <span></span><span></span>
+          </button>
+        </div>
       </div>
     </header>
 
-    <main id="top">
-      <section class="hero container">
-        <img src="./assets/dhruv.jpg" alt="Dhruv Sharma" class="profile-pic" />
-        <div>
-          <p class="eyebrow">Software Developer · Ajmer, Rajasthan</p>
-          <h1>Hi, I'm Dhruv Sharma.</h1>
-          <p class="hero-text">
-            I build and scale production Generative AI systems end to end:
-            agentic voice AI, LLM evaluation pipelines and serverless backends
-            on AWS, with React and TypeScript frontends.
+    <main id="top" class="container">
+      <!-- HERO -->
+      <section class="hero">
+        <img src="./assets/dhruv.jpg" alt="Portrait of Dhruv Sharma" class="avatar reveal" />
+        <p class="status reveal"><span class="dot"></span>Open to new opportunities</p>
+        <h1 class="reveal">
+          Hi, I'm Dhruv. I build <em>simple</em>, useful things for the web.
+        </h1>
+        <p class="hero-text reveal">
+          Software developer from Ajmer, India. I work across the stack with
+          React, TypeScript, Python and AWS.
+        </p>
+        <div class="btn-row reveal">
+          <a class="btn btn-primary" href="./assets/Dhruv_Sharma_Resume.pdf" target="_blank" rel="noopener">View résumé</a>
+          <a class="btn btn-outline" href="mailto:shrmadhruv11@gmail.com">Say hello</a>
+        </div>
+        <div class="social-links reveal">
+          <a href="https://github.com/dhrvshrm/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg></a>
+          <a href="https://www.linkedin.com/in/dhrv-shrm/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg></a>
+          <a href="https://medium.com/@dhr8v" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" /></svg></a>
+          <a href="https://x.com/dhrvshrm08" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
+        </div>
+      </section>
+
+      <!-- ABOUT -->
+      <section id="about" class="section">
+        <h2 class="section-label reveal">About</h2>
+        <div class="section-body">
+          <p class="lead reveal">
+            I'm a developer who enjoys turning ideas into simple, useful products. Most
+            of my time goes into AI-powered apps: making them fast, dependable and
+            easy to use. Outside work I build side projects to learn new things.
           </p>
-          <div class="btn-row">
-            <a
-              class="btn btn-primary"
-              href="./assets/Dhruv_Sharma_Resume.pdf"
-              target="_blank"
-              rel="noopener"
-              >Download CV</a
-            >
-            <a class="btn btn-outline" href="mailto:shrmadhruv11@gmail.com"
-              >Get in touch</a
-            >
-          </div>
-          <div class="social-links icons-only">
-            <a href="https://github.com/dhrvshrm/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg></a>
-            <a href="https://www.linkedin.com/in/dhrv-shrm/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg></a>
-            <a href="https://medium.com/@dhr8v" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" /></svg></a>
-            <a href="https://x.com/dhrvshrm08" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
-          </div>
         </div>
       </section>
 
-      <section id="about" class="section container">
-        <h2>About</h2>
-        <p class="lead">
-          I'm a Software Developer with 3+ years of experience shipping
-          Generative AI products to production. I work across the stack, from React and
-          TypeScript frontends to Python services and serverless AWS, and I care
-          about making AI systems reliable, auditable and cost efficient.
-        </p>
-      </section>
-
-      <section id="experience" class="section container">
-        <h2>Experience</h2>
-
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Software Developer</h3>
-              <p class="job-org">Team Geek Solutions · Remote</p>
-            </div>
-            <p class="job-date">Jul 2023 – Present</p>
-          </div>
-          <ul class="job-points">
-            <li>
-              Core engineer on an AI recruitment product, owning architecture
-              across 5 frontend apps and 200+ AWS Lambda functions.
-            </li>
-            <li>
-              Built an agentic voice AI platform that runs 800+ screening calls
-              a week.
-            </li>
-            <li>
-              Built LLM evaluation and AI proctoring systems with OpenAI and
-              Anthropic Claude.
-            </li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Technical Intern</h3>
-              <p class="job-org">Team Geek Solutions · Remote</p>
-            </div>
-            <p class="job-date">Jan 2023 – Jul 2023</p>
-          </div>
-          <ul class="job-points">
-            <li>
-              Built React UIs, a shared component library and micro-frontends
-              with Webpack Module Federation.
-            </li>
-            <li>
-              Wrote serverless backend functions with AWS Lambda and API
-              Gateway.
-            </li>
-          </ul>
-        </article>
-
-        <article class="job">
-          <div class="job-head">
-            <div>
-              <h3>Web Development Intern</h3>
-              <p class="job-org">Samagra Foundation · Remote</p>
-            </div>
-            <p class="job-date">Jun 2021 – Aug 2021</p>
-          </div>
-          <ul class="job-points">
-            <li>
-              Built an internship portal and led a team of 5 interns on the
-              front end.
-            </li>
-          </ul>
-        </article>
-
-        <p class="resume-note">
-          Full details are in my
-          <a
-            href="./assets/Dhruv_Sharma_Resume.pdf"
-            target="_blank"
-            rel="noopener"
-            >resume ↗</a
-          >
-        </p>
-      </section>
-
-      <section id="skills" class="section container">
-        <h2>Skills</h2>
-        <dl class="skills">
-          <div>
-            <dt>Languages</dt>
-            <dd>
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/html5/html5-original.svg"
-                  alt=""
-                />HTML</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/css3/css3-original.svg"
-                  alt=""
-                />CSS</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/javascript/javascript-original.svg"
-                  alt=""
-                />JavaScript</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/typescript/typescript-original.svg"
-                  alt=""
-                />TypeScript</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/python/python-original.svg"
-                  alt=""
-                />Python</span
-              >
-            </dd>
-          </div>
-          <div>
-            <dt>Frontend</dt>
-            <dd>
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/react/react-original.svg"
-                  alt=""
-                />React</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/nextjs/nextjs-original.svg"
-                  alt=""
-                />Next.js</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/materialui/materialui-original.svg"
-                  alt=""
-                />MUI</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/redux/redux-original.svg"
-                  alt=""
-                />Redux Toolkit</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/reactquery.svg"
-                  alt=""
-                />React Query</span
-              >
-              <span>Zustand</span>
-            </dd>
-          </div>
-          <div>
-            <dt>Backend &amp; Databases</dt>
-            <dd>
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/fastapi/fastapi-original.svg"
-                  alt=""
-                />FastAPI</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/mongodb/mongodb-original.svg"
-                  alt=""
-                />MongoDB</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/postgresql/postgresql-original.svg"
-                  alt=""
-                />PostgreSQL (pgvector)</span
-              >
-              <span>SQL</span>
-            </dd>
-          </div>
-          <div>
-            <dt>Cloud &amp; DevOps</dt>
-            <dd>
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/docker/docker-original.svg"
-                  alt=""
-                />Docker</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/awslambda.svg"
-                  alt=""
-                />AWS Lambda</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/amazonapigateway.svg"
-                  alt=""
-                />API Gateway</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/amazonec2.svg"
-                  alt=""
-                />EC2</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/amazons3.svg"
-                  alt=""
-                />S3</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/amazoncloudwatch.svg"
-                  alt=""
-                />CloudWatch</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/vercel.svg"
-                  alt=""
-                />Vercel</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/githubactions.svg"
-                  alt=""
-                />GitHub Actions</span
-              >
-            </dd>
-          </div>
-          <div>
-            <dt>Generative AI</dt>
-            <dd>
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/openai.svg"
-                  alt=""
-                />OpenAI</span
-              >
-              <span
-                ><img
-                  class="mono"
-                  src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/anthropic.svg"
-                  alt=""
-                />Anthropic Claude</span
-              >
-              <span>Agentic Workflows</span>
-              <span>Voice AI</span>
-              <span>LLM Evaluation</span>
-              <span>Structured Outputs</span>
-              <span>RAG &amp; Hybrid Search</span>
-              <span>Tool Calling</span>
-              <span>Prompt Engineering</span>
-            </dd>
-          </div>
-          <div>
-            <dt>Tools</dt>
-            <dd>
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/git/git-original.svg"
-                  alt=""
-                />Git</span
-              >
-              <span
-                ><img
-                  src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/webpack/webpack-original.svg"
-                  alt=""
-                />Webpack</span
-              >
-            </dd>
-          </div>
-        </dl>
-      </section>
-
-      <section id="projects" class="section container">
-        <h2>Projects</h2>
-        <div class="projects">
-          <article class="card">
-            <div class="card-head">
+      <!-- PROJECTS -->
+      <section id="projects" class="section">
+        <h2 class="section-label reveal">Projects</h2>
+        <div class="section-body">
+          <div class="projects">
+            <article class="project reveal">
+              <p class="project-year">2026</p>
               <h3>Twofold</h3>
-              <span class="card-date">Oct 2026</span>
-            </div>
-            <p>
-              An AI personal finance app on a double-entry ledger: receipt
-              scanning, auto-categorization, bank statement reconciliation,
-              budgets and unusual-spend alerts, cash-flow forecasts with a
-              "Can I afford it?" check, a goal-based investment planner, and an
-              AI copilot that answers with cited transactions.
-            </p>
-            <p class="tech">
-              Next.js · TypeScript · FastAPI · PostgreSQL (pgvector) · Gemini ·
-              RAG · DistilBERT · scikit-learn
-            </p>
-            <div class="card-links">
-              <a
-                href="https://fin-x-two.vercel.app/"
-                target="_blank"
-                rel="noopener"
-                >Live demo ↗</a
-              >
-              <a
-                href="https://github.com/dhrvshrm/FinX"
-                target="_blank"
-                rel="noopener"
-                >Code ↗</a
-              >
-            </div>
-          </article>
+              <p>
+                A personal finance app that scans receipts, tracks budgets and
+                answers "Can I afford it?" with an AI copilot.
+              </p>
+              <p class="tech">Next.js · FastAPI · PostgreSQL · RAG</p>
+              <div class="project-links">
+                <a href="https://fin-x-two.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dhrvshrm/FinX" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </article>
 
-          <article class="card">
-            <div class="card-head">
+            <article class="project reveal">
+              <p class="project-year">2026</p>
               <h3>Fitmind AI</h3>
-              <span class="card-date">Aug 2026</span>
-            </div>
-            <p>
-              A voice-first AI fitness coach that turns your mood and energy
-              into a daily workout plan, with live chat coaching and weekly
-              recaps.
-            </p>
-            <p class="tech">
-              React · TypeScript · FastAPI · MongoDB · Gemini · Groq
-            </p>
-            <div class="card-links">
-              <a
-                href="https://fitmind-ai-lyart.vercel.app/"
-                target="_blank"
-                rel="noopener"
-                >Live demo ↗</a
-              >
-              <a
-                href="https://github.com/dhrvshrm/fitmind-ai"
-                target="_blank"
-                rel="noopener"
-                >Code ↗</a
-              >
-            </div>
-          </article>
-
-        </div>
-
-        <h3 class="subhead">Writing</h3>
-        <a
-          class="blog-link"
-          href="https://medium.com/@dhr8v/understanding-javascript-call-stack-event-loop-and-asynchronous-patterns-c4a45f6c78fe"
-          target="_blank"
-          rel="noopener"
-        >
-          JavaScript Global Execution Context, Call Stack, Event Loop and
-          Asynchronous Patterns <span>↗</span>
-        </a>
-      </section>
-
-      <section id="education" class="section container">
-        <h2>Education</h2>
-        <div class="job-head">
-          <div>
-            <h3>B.Tech, Computer Science &amp; Engineering</h3>
-            <p class="job-org">IcfaiTech, The ICFAI University · Jaipur</p>
+              <p>
+                A voice-first fitness coach. Tell it how you feel and it plans
+                today's workout.
+              </p>
+              <p class="tech">React · FastAPI · MongoDB · Whisper</p>
+              <div class="project-links">
+                <a href="https://fitmind-ai-lyart.vercel.app/" target="_blank" rel="noopener">Live ↗</a>
+                <a href="https://github.com/dhrvshrm/fitmind-ai" target="_blank" rel="noopener">Code ↗</a>
+              </div>
+            </article>
           </div>
-          <p class="job-date">2019 – 2023</p>
+
+          <a class="writing reveal" href="https://medium.com/@dhr8v/understanding-javascript-call-stack-event-loop-and-asynchronous-patterns-c4a45f6c78fe" target="_blank" rel="noopener">
+            <span class="writing-label">Writing</span>
+            <span>How JavaScript's call stack and event loop work ↗</span>
+          </a>
         </div>
       </section>
 
-      <section id="contact" class="section container contact">
-        <h2>Let's talk</h2>
-        <p class="lead">
-          I'm open to new opportunities. The quickest way to reach me is by
-          email.
-        </p>
-        <a class="btn btn-primary" href="mailto:shrmadhruv11@gmail.com"
-          >shrmadhruv11@gmail.com</a
-        >
+      <!-- EXPERIENCE -->
+      <section id="experience" class="section">
+        <h2 class="section-label reveal">Experience</h2>
+        <div class="section-body">
+          <ul class="timeline reveal">
+            <li><span class="t-role">Software Developer</span><span class="t-org">Team Geek Solutions</span><span class="t-date">2023 – Now</span></li>
+            <li><span class="t-role">Technical Intern</span><span class="t-org">Team Geek Solutions</span><span class="t-date">2023</span></li>
+            <li><span class="t-role">Web Development Intern</span><span class="t-org">Samagra Foundation</span><span class="t-date">2021</span></li>
+            <li><span class="t-role">B.Tech, Computer Science</span><span class="t-org">IcfaiTech, Jaipur</span><span class="t-date">2019 – 2023</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- SKILLS -->
+      <section id="skills" class="section">
+        <h2 class="section-label reveal">Skills</h2>
+        <div class="section-body skills reveal">
+          <div class="skill-row">
+            <h3>AI</h3>
+            <div class="chips">
+              <span><img class="mono-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/openai.svg" alt="" />OpenAI</span>
+              <span><img class="mono-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@16.33.0/icons/anthropic.svg" alt="" />Anthropic</span>
+              <span>Agents</span><span>RAG</span><span>LLM Evals</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Frontend</h3>
+            <div class="chips">
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/react/react-original.svg" alt="" />React</span>
+              <span><img class="mono-icon" src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/nextjs/nextjs-original.svg" alt="" />Next.js</span>
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/typescript/typescript-original.svg" alt="" />TypeScript</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Backend</h3>
+            <div class="chips">
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/python/python-original.svg" alt="" />Python</span>
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/fastapi/fastapi-original.svg" alt="" />FastAPI</span>
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/postgresql/postgresql-original.svg" alt="" />PostgreSQL</span>
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/mongodb/mongodb-original.svg" alt="" />MongoDB</span>
+            </div>
+          </div>
+          <div class="skill-row">
+            <h3>Cloud</h3>
+            <div class="chips">
+              <span><img class="mono-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/amazonaws.svg" alt="" />AWS</span>
+              <span><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@2.17.0/icons/docker/docker-original.svg" alt="" />Docker</span>
+              <span><img class="mono-icon" src="https://cdn.jsdelivr.net/npm/simple-icons@11.0.0/icons/vercel.svg" alt="" />Vercel</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CONTACT -->
+      <section id="contact" class="section contact">
+        <h2 class="contact-title reveal">Let's <em>talk.</em></h2>
+        <p class="reveal">Have an idea, a role or just want to say hi? Email is the quickest way.</p>
+        <div class="btn-row reveal">
+          <a class="btn btn-primary" href="mailto:shrmadhruv11@gmail.com">shrmadhruv11@gmail.com</a>
+          <button class="btn btn-outline copy-email" data-email="shrmadhruv11@gmail.com">Copy</button>
+        </div>
       </section>
     </main>
 
     <footer class="footer container">
       <p>© 2026 Dhruv Sharma</p>
-      <div class="social-links icons-only">
-        <a href="https://github.com/dhrvshrm/" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" /></svg></a>
-        <a href="https://www.linkedin.com/in/dhrv-shrm/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z" /></svg></a>
-        <a href="https://medium.com/@dhr8v" target="_blank" rel="noopener" aria-label="Medium"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13.54 12a6.8 6.8 0 01-6.77 6.82A6.8 6.8 0 010 12a6.8 6.8 0 016.77-6.82A6.8 6.8 0 0113.54 12zM20.96 12c0 3.54-1.51 6.42-3.38 6.42-1.87 0-3.39-2.88-3.39-6.42s1.52-6.42 3.39-6.42 3.38 2.88 3.38 6.42M24 12c0 3.17-.53 5.75-1.19 5.75-.66 0-1.19-2.58-1.19-5.75s.53-5.75 1.19-5.75C23.47 6.25 24 8.83 24 12z" /></svg></a>
-        <a href="https://x.com/dhrvshrm08" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.901 1.153h3.68l-8.04 9.19L24 22.846h-7.406l-5.8-7.584-6.638 7.584H.474l8.6-9.83L0 1.154h7.594l5.243 6.932ZM17.61 20.644h2.039L6.486 3.24H4.298Z" /></svg></a>
-      </div>
+      <a href="#top">Back to top ↑</a>
     </footer>
 
     <script src="script.js"></script>
