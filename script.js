@@ -28,7 +28,7 @@
   onScroll();
 
   /* Highlight the nav link for the section in view */
-  const links = [...navLinks.querySelectorAll("a")];
+  const links = [...navLinks.querySelectorAll('a[href^="#"]')];
   const sectionObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -44,7 +44,7 @@
   });
 
   /* Fade sections in as they scroll into view */
-  document.querySelectorAll(".hero > .reveal").forEach((el, i) => el.style.setProperty("--d", i * 0.07 + "s"));
+  document.querySelectorAll(".hero .reveal").forEach((el, i) => el.style.setProperty("--d", i * 0.07 + "s"));
   const revealObserver = new IntersectionObserver(
     (entries) => {
       entries.forEach((entry) => {
@@ -56,6 +56,21 @@
     { threshold: 0.1 }
   );
   document.querySelectorAll(".reveal").forEach((el) => revealObserver.observe(el));
+
+  /* Rotating word in the headline */
+  const rot = document.querySelector(".rotator em");
+  const words = ["AI agents", "voice assistants", "RAG copilots", "smart web apps"];
+  if (rot && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    let w = 0;
+    setInterval(() => {
+      rot.classList.add("out");
+      setTimeout(() => {
+        w = (w + 1) % words.length;
+        rot.textContent = words[w];
+        rot.classList.remove("out");
+      }, 350);
+    }, 2600);
+  }
 
   /* Copy email */
   const copyBtn = document.querySelector(".copy-email");
